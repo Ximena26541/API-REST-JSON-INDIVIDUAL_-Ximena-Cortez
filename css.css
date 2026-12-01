@@ -1,0 +1,33 @@
+
+body {
+    background-color: #f8f5f0;
+}
+
+nav {
+    background-color: #654321;
+}
+
+header {
+    background-color: #eadbc8;
+    color: #654321;
+}
+
+header h1 {
+    font-weight: bold;
+}
+
+.card {
+    height: 100%;
+    background-color: white;
+}
+
+.card img {
+    height: 220px;
+    object-fit: contain;
+    padding: 10px;
+}
+
+footer {
+    background-color: #654321;
+    color: white;
+}
